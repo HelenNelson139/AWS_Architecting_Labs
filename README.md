@@ -1,7 +1,7 @@
 # AWS Architecting Labs — Overview
 A collection of hands-on AWS labs covering core services and architectural patterns.
 ### Teacher: Viet Tran
-### Student: Hoang Thai Ngoc - nhelenastra
+### Student: Hoang Thai Ngoc - nhelenastra@gmail.com
 ---
 
 ## Labs Summary
